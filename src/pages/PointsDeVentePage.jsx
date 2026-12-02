@@ -6,6 +6,11 @@ import Header from "../blocs/Header";
 import SubHeader from "../blocs/SubHeader";
 import { ThemeContext } from "../contexts/ThemeContext";
 
+const images = import.meta.glob("../images/*", {
+  eager: true,
+  import: "default",
+});
+
 function PointsDeVente() {
   const style = useContext(ThemeContext);
 
@@ -19,6 +24,16 @@ function PointsDeVente() {
           </p>
         ),
         image: "marche.jpg",
+      },
+      {
+        title: "Marché de Lannion",
+        text: <p>Le jeudi 9h - 13h</p>,
+        image: "marche_lannion.webp",
+      },
+      {
+        title: "Marché de Plouaret",
+        text: <p>Le mardi 9h - 13h</p>,
+        image: "marche_plouaret.png",
       },
       {
         title: "Maison de Kerdies",
@@ -39,6 +54,16 @@ function PointsDeVente() {
         title: "Super U",
         text: <p>Lanmeur</p>,
         image: "superu.png",
+      },
+      {
+        title: "Super U",
+        text: <p>Plestin-les-Grèves</p>,
+        image: "superu.png",
+      },
+      {
+        title: "Carrefour",
+        text: <p>Saint-Martin-des-Champs</p>,
+        image: "carrefour.png",
       },
       {
         title: "Le Grand Café de la Terrasse",
@@ -66,9 +91,19 @@ function PointsDeVente() {
         image: "dourduff.webp",
       },
       {
-        title: "Le Bar de Viarmes",
-        text: <p>Bar/Restaurant à Morlaix</p>,
-        image: "viarmes.webp",
+        title: "Le Friko",
+        text: <p>Bar/Restaurant à Guimaëc.</p>,
+        image: "friko.jpg",
+      },
+      {
+        title: "Le Ty Gasnou",
+        text: <p>Bar/Restaurant à Plougasnou.</p>,
+        image: "tygasnou.jpg",
+      },
+      {
+        title: "Les Embruns",
+        text: <p>Crêperie/Restaurant à Plougasnou.</p>,
+        image: "embruns.jpg",
       },
     ];
     return elements.map((el, i) => (
@@ -76,7 +111,7 @@ function PointsDeVente() {
         <div className="md:grid grid-cols-3">
           <img
             alt={el.title}
-            src={require(`../images/${el.image}`)}
+            src={images[`../images/${el.image}`]}
             className="rounded w-36 h-36 object-cover"
           />
           <div className="flex flex-col">

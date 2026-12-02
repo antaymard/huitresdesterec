@@ -7,6 +7,9 @@ import { Link } from "react-router-dom";
 import { OysterIcon } from "../icons/Oyster";
 import { PhoneIcon } from "@heroicons/react/24/solid";
 import dayjs from "dayjs";
+import parcsAHuitresImg from "../images/parcs_a_huitres.jpg";
+import huitresMainImg from "../images/huitres_main.jpg";
+import degustationImg from "../images/degustation.jpg";
 
 function HomePage() {
   return (
@@ -18,7 +21,7 @@ function HomePage() {
       <img
         alt="Parcs à huitres en Baie de Morlaix"
         className="w-full -mt-6 aspect-square sm:aspect-auto object-cover sm:object-fill object-left"
-        src={require("../images/parcs_a_huitres.jpg")}
+        src={parcsAHuitresImg}
       />
 
       <Container
@@ -70,7 +73,7 @@ function HomePage() {
         <div className="w-full md:grid grid-cols-2 gap-8 items-center">
           <img
             alt="Huitre récoltée"
-            src={require("../images/huitres_main.jpg")}
+            src={huitresMainImg}
             className="md:rounded"
           />
           <div className="flex flex-col px-5 md:px-0 mt-5 md:mt-0">
@@ -150,7 +153,7 @@ function HomePage() {
         <div className="md:grid grid-cols-2 gap-8 items-center">
           <img
             alt=""
-            src={require("../images/degustation.jpg")}
+              src={degustationImg}
             className="hidden md:block md:rounded"
           />
           <div>
@@ -164,7 +167,7 @@ function HomePage() {
             </h3>
             <img
               alt=""
-              src={require("../images/degustation.jpg")}
+            src={degustationImg}
               className="md:hidden md:rounded mb-5"
             />
             <div className="flex flex-col  px-5 md:px-0">

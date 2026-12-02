@@ -6,6 +6,11 @@ import Header from "../blocs/Header";
 import SubHeader from "../blocs/SubHeader";
 import { ThemeContext } from "../contexts/ThemeContext";
 
+const images = import.meta.glob("../images/*", {
+  eager: true,
+  import: "default",
+});
+
 function CoquillagesPage() {
   const style = useContext(ThemeContext);
 
@@ -188,7 +193,7 @@ function CoquillagesPage() {
         }}
       >
         <img
-          src={require(`../images/${con.image}`)}
+          src={images[`../images/${con.image}`]}
           className="sm:h-52 object-contain bottom-0 left-0 transition-all duration-75 self-center"
           alt=""
         />

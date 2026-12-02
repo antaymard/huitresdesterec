@@ -4,6 +4,7 @@ import Footer from "../blocs/Footer";
 import Header from "../blocs/Header";
 import SubHeader from "../blocs/SubHeader";
 import { ThemeContext } from "../contexts/ThemeContext";
+import staticmapImg from "../images/staticmap.png";
 
 function ContactPage() {
   const style = useContext(ThemeContext);
@@ -40,7 +41,7 @@ function ContactPage() {
             <p>Du lundi au samedi : 11 h - 21 h</p>
           </div>
           <img
-            src={require("../images/staticmap.png")}
+            src={staticmapImg}
             className="w-full object-cover rounded-lg mt-8"
             alt="Carte de la baie de Morlaix"
           />

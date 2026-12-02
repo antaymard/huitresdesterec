@@ -53,7 +53,7 @@ function CommandePage() {
 
           {/* PAYPAL */}
           <div className="flex flex-col gap-3 w-full md:w-auto py-5 md:p-5 md:rounded bg-slate-100 shadow-lg">
-            <h3 className="font-bold font-round text-xl text-center mb-5 text-main">
+            <h3 className="font-bold font-round text-xl text-center  mb-5 text-main">
               Faîtes votre choix !
             </h3>
             <p className="mb-5">
@@ -107,38 +107,36 @@ function CommandePage() {
                 />
                 <input type="hidden" name="on0" value="CREUSES NR01" />
                 <select name="os0">
-                  <option value="3 kg">&nbsp;&nbsp;3 kg - 35.90 EUR</option>
-                  <option value="4 kg">&nbsp;&nbsp;4 kg - 41.90 EUR</option>
-                  <option value="5 kg">&nbsp;&nbsp;5 kg - 47.90 EUR</option>
-                  <option value="6 kg">&nbsp;&nbsp;6 kg - 58.00 EUR</option>
-                  <option value="7 kg">&nbsp;&nbsp;7 kg - 64.00 EUR</option>
-                  <option value="8 kg">&nbsp;&nbsp;8 kg - 70.00 EUR</option>
-                  <option value="9 kg">&nbsp;&nbsp;9 kg - 76.00 EUR</option>
-                  <option value="10 kg">10 kg - 82.00 EUR</option>
-                  <option value="15 kg">15 kg - 117.90 EUR</option>
+                  <option value="3 kg">&nbsp;&nbsp;3 kg - 41.90 EUR</option>
+                  <option value="4 kg">&nbsp;&nbsp;4 kg - 49.90 EUR</option>
+                  <option value="5 kg">&nbsp;&nbsp;5 kg - 57.90 EUR</option>
+                  <option value="6 kg">&nbsp;&nbsp;6 kg - 70.00 EUR</option>
+                  <option value="7 kg">&nbsp;&nbsp;7 kg - 78.00 EUR</option>
+                  <option value="8 kg">&nbsp;&nbsp;8 kg - 86.00 EUR</option>
+                  <option value="9 kg">&nbsp;&nbsp;9 kg - 94.00 EUR</option>
+                  <option value="10 kg">10 kg - 102.00 EUR</option>
+                  <option value="15 kg">15 kg - 147.90 EUR</option>
                 </select>
 
                 <input type="hidden" name="currency_code" value="EUR" />
                 <input type="hidden" name="option_select0" value="3 kg" />
-                <input type="hidden" name="option_amount0" value="35.90" />
+                <input type="hidden" name="option_amount0" value="41.90" />
                 <input type="hidden" name="option_select1" value="4 kg" />
-                <input type="hidden" name="option_amount1" value="41.90" />
+                <input type="hidden" name="option_amount1" value="49.90" />
                 <input type="hidden" name="option_select2" value="5 kg" />
-                <input type="hidden" name="option_amount2" value="47.90" />
+                <input type="hidden" name="option_amount2" value="57.90" />
                 <input type="hidden" name="option_select3" value="6 kg" />
-                <input type="hidden" name="option_amount3" value="58.00" />
+                <input type="hidden" name="option_amount3" value="70.00" />
                 <input type="hidden" name="option_select4" value="7 kg" />
-                <input type="hidden" name="option_amount4" value="64.00" />
+                <input type="hidden" name="option_amount4" value="78.00" />
                 <input type="hidden" name="option_select5" value="8 kg" />
-                <input type="hidden" name="option_amount5" value="70.00" />
+                <input type="hidden" name="option_amount5" value="86.00" />
                 <input type="hidden" name="option_select6" value="9 kg" />
-                <input type="hidden" name="option_amount6" value="76.00" />
+                <input type="hidden" name="option_amount6" value="94.00" />
                 <input type="hidden" name="option_select7" value="10 kg" />
-                <input type="hidden" name="option_amount7" value="82.00" />
+                <input type="hidden" name="option_amount7" value="102.00" />
                 <input type="hidden" name="option_select8" value="15 kg" />
-                <input type="hidden" name="option_amount8" value="117.90" />
-                <input type="hidden" name="option_select9" value="test" />
-                <input type="hidden" name="option_amount9" value="0.10" />
+                <input type="hidden" name="option_amount8" value="147.90" />
                 <input type="hidden" name="option_index" value="0" />
 
                 <img
@@ -206,36 +204,36 @@ function CommandePage() {
                 />
                 <input type="hidden" name="on0" value="CREUSES NR02" />
                 <select name="os0">
-                  <option value="3 kg">&nbsp;&nbsp;3 kg - 34.10 EUR</option>
-                  <option value="4 kg">&nbsp;&nbsp;4 kg - 39.50 EUR</option>
-                  <option value="5 kg">&nbsp;&nbsp;5 kg - 44.90 EUR</option>
-                  <option value="6 kg">&nbsp;&nbsp;6 kg - 54.50 EUR</option>
-                  <option value="7 kg">&nbsp;&nbsp;7 kg - 59.80 EUR</option>
-                  <option value="8 kg">&nbsp;&nbsp;8 kg - 65.20 EUR</option>
-                  <option value="9 kg">&nbsp;&nbsp;9 kg - 70.60 EUR</option>
-                  <option value="10 kg">10 kg - 76.00 EUR</option>
-                  <option value="15 kg">15 kg - 108.90 EUR</option>
+                  <option value="3 kg">&nbsp;&nbsp;3 kg - 40.10 EUR</option>
+                  <option value="4 kg">&nbsp;&nbsp;4 kg - 47.50 EUR</option>
+                  <option value="5 kg">&nbsp;&nbsp;5 kg - 54.90 EUR</option>
+                  <option value="6 kg">&nbsp;&nbsp;6 kg - 66.50 EUR</option>
+                  <option value="7 kg">&nbsp;&nbsp;7 kg - 73.80 EUR</option>
+                  <option value="8 kg">&nbsp;&nbsp;8 kg - 81.20 EUR</option>
+                  <option value="9 kg">&nbsp;&nbsp;9 kg - 88.60 EUR</option>
+                  <option value="10 kg">10 kg - 96.00 EUR</option>
+                  <option value="15 kg">15 kg - 138.90 EUR</option>
                 </select>
 
                 <input type="hidden" name="currency_code" value="EUR" />
                 <input type="hidden" name="option_select0" value="3 kg" />
-                <input type="hidden" name="option_amount0" value="34.10" />
+                <input type="hidden" name="option_amount0" value="40.10" />
                 <input type="hidden" name="option_select1" value="4 kg" />
-                <input type="hidden" name="option_amount1" value="39.50" />
+                <input type="hidden" name="option_amount1" value="47.50" />
                 <input type="hidden" name="option_select2" value="5 kg" />
-                <input type="hidden" name="option_amount2" value="44.90" />
+                <input type="hidden" name="option_amount2" value="54.90" />
                 <input type="hidden" name="option_select3" value="6 kg" />
-                <input type="hidden" name="option_amount3" value="54.50" />
+                <input type="hidden" name="option_amount3" value="66.50" />
                 <input type="hidden" name="option_select4" value="7 kg" />
-                <input type="hidden" name="option_amount4" value="59.80" />
+                <input type="hidden" name="option_amount4" value="73.80" />
                 <input type="hidden" name="option_select5" value="8 kg" />
-                <input type="hidden" name="option_amount5" value="65.20" />
+                <input type="hidden" name="option_amount5" value="81.20" />
                 <input type="hidden" name="option_select6" value="9 kg" />
-                <input type="hidden" name="option_amount6" value="70.60" />
+                <input type="hidden" name="option_amount6" value="88.60" />
                 <input type="hidden" name="option_select7" value="10 kg" />
-                <input type="hidden" name="option_amount7" value="76.00" />
+                <input type="hidden" name="option_amount7" value="96.00" />
                 <input type="hidden" name="option_select8" value="15 kg" />
-                <input type="hidden" name="option_amount8" value="108.90" />
+                <input type="hidden" name="option_amount8" value="138.90" />
                 <input type="hidden" name="option_index" value="0" />
 
                 <img
@@ -305,36 +303,36 @@ function CommandePage() {
                 <input type="hidden" name="on0" value="CREUSES NR03" />
 
                 <select name="os0">
-                  <option value="3 kg">&nbsp;&nbsp;3 kg - 32.90 EUR</option>
-                  <option value="4 kg">&nbsp;&nbsp;4 kg - 37.90 EUR</option>
-                  <option value="5 kg">&nbsp;&nbsp;5 kg - 42.90 EUR</option>
-                  <option value="6 kg">&nbsp;&nbsp;6 kg - 52.00 EUR</option>
-                  <option value="7 kg">&nbsp;&nbsp;7 kg - 57.00 EUR</option>
-                  <option value="8 kg">&nbsp;&nbsp;8 kg - 62.00 EUR</option>
-                  <option value="9 kg">&nbsp;&nbsp;9 kg - 67.00 EUR</option>
-                  <option value="10 kg">10 kg - 72.00 EUR</option>
-                  <option value="15 kg">15 kg - 102.90 EUR</option>
+                  <option value="3 kg">&nbsp;&nbsp;3 kg - 38.90 EUR</option>
+                  <option value="4 kg">&nbsp;&nbsp;4 kg - 45.90 EUR</option>
+                  <option value="5 kg">&nbsp;&nbsp;5 kg - 52.90 EUR</option>
+                  <option value="6 kg">&nbsp;&nbsp;6 kg - 64.00 EUR</option>
+                  <option value="7 kg">&nbsp;&nbsp;7 kg - 71.00 EUR</option>
+                  <option value="8 kg">&nbsp;&nbsp;8 kg - 78.00 EUR</option>
+                  <option value="9 kg">&nbsp;&nbsp;9 kg - 85.00 EUR</option>
+                  <option value="10 kg">10 kg - 92.00 EUR</option>
+                  <option value="15 kg">15 kg - 132.90 EUR</option>
                 </select>
 
                 <input type="hidden" name="currency_code" value="EUR" />
                 <input type="hidden" name="option_select0" value="3 kg" />
-                <input type="hidden" name="option_amount0" value="32.90" />
+                <input type="hidden" name="option_amount0" value="38.90" />
                 <input type="hidden" name="option_select1" value="4 kg" />
-                <input type="hidden" name="option_amount1" value="37.90" />
+                <input type="hidden" name="option_amount1" value="45.90" />
                 <input type="hidden" name="option_select2" value="5 kg" />
-                <input type="hidden" name="option_amount2" value="42.90" />
+                <input type="hidden" name="option_amount2" value="52.90" />
                 <input type="hidden" name="option_select3" value="6 kg" />
-                <input type="hidden" name="option_amount3" value="52.00" />
+                <input type="hidden" name="option_amount3" value="64.00" />
                 <input type="hidden" name="option_select4" value="7 kg" />
-                <input type="hidden" name="option_amount4" value="57.00" />
+                <input type="hidden" name="option_amount4" value="71.00" />
                 <input type="hidden" name="option_select5" value="8 kg" />
-                <input type="hidden" name="option_amount5" value="62.00" />
+                <input type="hidden" name="option_amount5" value="78.00" />
                 <input type="hidden" name="option_select6" value="9 kg" />
-                <input type="hidden" name="option_amount6" value="67.00" />
+                <input type="hidden" name="option_amount6" value="85.00" />
                 <input type="hidden" name="option_select7" value="10 kg" />
-                <input type="hidden" name="option_amount7" value="72.00" />
+                <input type="hidden" name="option_amount7" value="92.00" />
                 <input type="hidden" name="option_select8" value="15 kg" />
-                <input type="hidden" name="option_amount8" value="102.90" />
+                <input type="hidden" name="option_amount8" value="132.90" />
                 <input type="hidden" name="option_index" value="0" />
 
                 <img
@@ -404,36 +402,36 @@ function CommandePage() {
                 <input type="hidden" name="on0" value="CREUSES NR04" />
 
                 <select name="os0">
-                  <option value="3 kg">&nbsp;&nbsp;3 kg - 32.30 EUR</option>
-                  <option value="4 kg">&nbsp;&nbsp;4 kg - 37.10 EUR</option>
-                  <option value="5 kg">&nbsp;&nbsp;5 kg - 41.90 EUR</option>
-                  <option value="6 kg">&nbsp;&nbsp;6 kg - 50.80 EUR</option>
-                  <option value="7 kg">&nbsp;&nbsp;7 kg - 55.60 EUR</option>
-                  <option value="8 kg">&nbsp;&nbsp;8 kg - 60.40 EUR</option>
-                  <option value="9 kg">&nbsp;&nbsp;9 kg - 65.20 EUR</option>
-                  <option value="10 kg">10 kg - 70.00 EUR</option>
-                  <option value="15 kg">15 kg - 99.90 EUR</option>
+                  <option value="3 kg">&nbsp;&nbsp;3 kg - 38.30 EUR</option>
+                  <option value="4 kg">&nbsp;&nbsp;4 kg - 45.10 EUR</option>
+                  <option value="5 kg">&nbsp;&nbsp;5 kg - 51.90 EUR</option>
+                  <option value="6 kg">&nbsp;&nbsp;6 kg - 62.80 EUR</option>
+                  <option value="7 kg">&nbsp;&nbsp;7 kg - 69.60 EUR</option>
+                  <option value="8 kg">&nbsp;&nbsp;8 kg - 76.40 EUR</option>
+                  <option value="9 kg">&nbsp;&nbsp;9 kg - 83.20 EUR</option>
+                  <option value="10 kg">10 kg - 90.00 EUR</option>
+                  <option value="15 kg">15 kg - 129.90 EUR</option>
                 </select>
 
                 <input type="hidden" name="currency_code" value="EUR" />
                 <input type="hidden" name="option_select0" value="3 kg" />
-                <input type="hidden" name="option_amount0" value="32.30" />
+                <input type="hidden" name="option_amount0" value="38.30" />
                 <input type="hidden" name="option_select1" value="4 kg" />
-                <input type="hidden" name="option_amount1" value="37.10" />
+                <input type="hidden" name="option_amount1" value="45.10" />
                 <input type="hidden" name="option_select2" value="5 kg" />
-                <input type="hidden" name="option_amount2" value="41.90" />
+                <input type="hidden" name="option_amount2" value="51.90" />
                 <input type="hidden" name="option_select3" value="6 kg" />
-                <input type="hidden" name="option_amount3" value="50.80" />
+                <input type="hidden" name="option_amount3" value="62.80" />
                 <input type="hidden" name="option_select4" value="7 kg" />
-                <input type="hidden" name="option_amount4" value="55.60" />
+                <input type="hidden" name="option_amount4" value="69.60" />
                 <input type="hidden" name="option_select5" value="8 kg" />
-                <input type="hidden" name="option_amount5" value="60.40" />
+                <input type="hidden" name="option_amount5" value="76.40" />
                 <input type="hidden" name="option_select6" value="9 kg" />
-                <input type="hidden" name="option_amount6" value="65.20" />
+                <input type="hidden" name="option_amount6" value="83.20" />
                 <input type="hidden" name="option_select7" value="10 kg" />
-                <input type="hidden" name="option_amount7" value="70.00" />
+                <input type="hidden" name="option_amount7" value="90.00" />
                 <input type="hidden" name="option_select8" value="15 kg" />
-                <input type="hidden" name="option_amount8" value="99.90" />
+                <input type="hidden" name="option_amount8" value="129.90" />
                 <input type="hidden" name="option_index" value="0" />
 
                 <img
@@ -503,36 +501,36 @@ function CommandePage() {
                 <input type="hidden" name="on0" value="CREUSES NR05" />
 
                 <select name="os0">
-                  <option value="3 kg">&nbsp;&nbsp;3 kg - 31.10 EUR</option>
-                  <option value="4 kg">&nbsp;&nbsp;4 kg - 35.50 EUR</option>
-                  <option value="5 kg">&nbsp;&nbsp;5 kg - 39.90 EUR</option>
-                  <option value="6 kg">&nbsp;&nbsp;6 kg - 48.40 EUR</option>
-                  <option value="7 kg">&nbsp;&nbsp;7 kg - 52.80 EUR</option>
-                  <option value="8 kg">&nbsp;&nbsp;8 kg - 57.20 EUR</option>
-                  <option value="9 kg">&nbsp;&nbsp;9 kg - 61.60 EUR</option>
-                  <option value="10 kg">10 kg - 66.00 EUR</option>
-                  <option value="15 kg">15 kg - 93.90 EUR</option>
+                  <option value="3 kg">&nbsp;&nbsp;3 kg - 37.10 EUR</option>
+                  <option value="4 kg">&nbsp;&nbsp;4 kg - 43.50 EUR</option>
+                  <option value="5 kg">&nbsp;&nbsp;5 kg - 49.90 EUR</option>
+                  <option value="6 kg">&nbsp;&nbsp;6 kg - 60.40 EUR</option>
+                  <option value="7 kg">&nbsp;&nbsp;7 kg - 66.80 EUR</option>
+                  <option value="8 kg">&nbsp;&nbsp;8 kg - 73.20 EUR</option>
+                  <option value="9 kg">&nbsp;&nbsp;9 kg - 79.60 EUR</option>
+                  <option value="10 kg">10 kg - 86.00 EUR</option>
+                  <option value="15 kg">15 kg - 123.90 EUR</option>
                 </select>
 
                 <input type="hidden" name="currency_code" value="EUR" />
                 <input type="hidden" name="option_select0" value="3 kg" />
-                <input type="hidden" name="option_amount0" value="31.10" />
+                <input type="hidden" name="option_amount0" value="37.10" />
                 <input type="hidden" name="option_select1" value="4 kg" />
-                <input type="hidden" name="option_amount1" value=" 35.50" />
+                <input type="hidden" name="option_amount1" value="43.50" />
                 <input type="hidden" name="option_select2" value="5 kg" />
-                <input type="hidden" name="option_amount2" value="39.90" />
+                <input type="hidden" name="option_amount2" value="49.90" />
                 <input type="hidden" name="option_select3" value="6 kg" />
-                <input type="hidden" name="option_amount3" value="48.40" />
+                <input type="hidden" name="option_amount3" value="60.40" />
                 <input type="hidden" name="option_select4" value="7 kg" />
-                <input type="hidden" name="option_amount4" value="52.80" />
+                <input type="hidden" name="option_amount4" value="66.80" />
                 <input type="hidden" name="option_select5" value="8 kg" />
-                <input type="hidden" name="option_amount5" value="57.20" />
+                <input type="hidden" name="option_amount5" value="73.20" />
                 <input type="hidden" name="option_select6" value="9 kg" />
-                <input type="hidden" name="option_amount6" value="61.60" />
+                <input type="hidden" name="option_amount6" value="79.60" />
                 <input type="hidden" name="option_select7" value="10 kg" />
-                <input type="hidden" name="option_amount7" value="66.00" />
+                <input type="hidden" name="option_amount7" value="86.00" />
                 <input type="hidden" name="option_select8" value="15 kg" />
-                <input type="hidden" name="option_amount8" value="93.90" />
+                <input type="hidden" name="option_amount8" value="123.90" />
                 <input type="hidden" name="option_index" value="0" />
 
                 <img

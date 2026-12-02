@@ -15,11 +15,19 @@ function Header({
         </h1>
         <h4 className="font-hand">{subTitle}</h4>
         <div className="rounded-full leading-tight text-main mt-8 md:mt-0 md:absolute left-0 h-32 w-32 flex flex-col items-center justify-center text-center md:-rotate-12">
-          <img
-            src={Medal}
-            alt="Illustration de la médaille du Mérite Agricole"
-          />
-          <p>Médaille d'Or 2024</p>
+          <div className="flex sm:mt-5 md:mt-0">
+            <img
+              src={Medal}
+              alt="Illustration de la médaille du Mérite Agricole"
+              className="-ml-8 h-32 aspect-square"
+            />
+            <img
+              src={Medal}
+              alt="Illustration de la médaille du Mérite Agricole"
+              className="-ml-16 h-32 aspect-square"
+            />
+          </div>
+          <p>Médailles d'Or 2024 & 2026</p>
         </div>
       </a>
     </div>
